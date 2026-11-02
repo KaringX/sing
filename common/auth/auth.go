@@ -3,8 +3,8 @@ package auth
 import "github.com/sagernet/sing/common"
 
 type User struct {
-	Username string `json:"username,omitempty"` //karing
-	Password string `json:"password,omitempty"` //karing
+	Username string `json:"username"`
+	Password string `json:"password"`
 }
 
 type Authenticator struct {
